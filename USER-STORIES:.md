@@ -1,4 +1,4 @@
-# USER STORIES:
+### USER STORIES:
 
 1. As a user I want to be able to search for venues who are looking for musicians based on my user profile. 
 2. As a visitor on “Pitch” I want to be able to search for venues who are currently playing music of my interest without signing up for an account.
