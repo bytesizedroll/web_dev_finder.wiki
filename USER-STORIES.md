@@ -24,7 +24,7 @@ d. Venue Managers
  4. As a musician I want to be able to rate the venue that hired me so that others can know the quality of the musician.
  5. As a musician I would like advertise myself and my availability even when not in my hometown so that I may perform on the road.
  6. As an admin I want to be able to ban musicians or venues that reach a certain low rating level as to protect other customers.
- 7. As a musician I would like to be able to be listed as an individual and as part of a band so that I can perform by myself or with my bandmates.
- 8. As a visitor I would like to see a map of venues that are hosting differnt musicians near me so I can listen to some music close to me.
+ 7. As a musician I would like to be able to be listed as an individual and as part of a band so that I can perform by myself or with my band-mates.
+ 8. As a visitor I would like to see a map of venues that are hosting different musicians near me so I can listen to some music close to me.
  9. As an admin I want to be able to enter a negotiation between a musician and venue if necessary to protect both sides.
  10. As a musician I would like to easily be able to delete my account and all postings associated with it if I want to discontinue use of Pitch.
