@@ -28,3 +28,16 @@ d. Venue Managers
  8. As a visitor I would like to see a map of venues that are hosting different musicians near me so I can listen to some music close to me.
  9. As an admin I want to be able to enter a negotiation between a musician and venue if necessary to protect both sides.
  10. As a musician I would like to easily be able to delete my account and all postings associated with it if I want to discontinue use of Pitch.
+
+### User Stories Venue Managers
+
+1. As a Music manager at a restaurant I want to post online (not on Facebook or IG etc) on a platform just for musicians when I need someone to play at my restaurant.
+2. As a venue I want to be able to schedule appointments online and not have to call each musician for it.
+3. As a manager, I want to tag a category I need a musician/band in.
+4. As a manager I want to be able rate the musician who played at my restaurant or event.
+5. As a manager I want to be able to see this person's work online before scheduling an appointment with them.
+6. Based on musician’s ratings/reviews, as a venue I want to send an online request for musician’s work (if account is not public).
+7. As a manager, I want to specify how musicians will get paid.
+8. As a manager, I want to notify bands of any schedule change just by a push notification on the phone instead of calling each one of them.
+9. As a music manager for multiple businesses I want to be able to use the same account to handle appointments for different locations.
+10. As a music manager I want to specify how the band or musician will get paid so they can filter their search. 11 As a manager I want to see what other venues think of the musician/band I’m about to hire for an event.
