@@ -1,1 +1,0 @@
-[Javelin board](https://drive.google.com/open?id=0B-iQja-taaYNM1gwQjJxRGlfUlU) for PITCH
