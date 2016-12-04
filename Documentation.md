@@ -1,3 +1,12 @@
+# SetUp 
+To set up project
+* 1) Create virtual environment - virtualenv venv
+* 2) Activate virtual env - source venv/bin/activate
+* 3) Install requirements from requirements.txt file
+
+     `pip install -r requirements.txt`
+
+
 # What is PITCH
 PITCH is an online platform that connects musicians and local venues. Venues include restaurants, bars or any events that require a musician or a band. Based on our user stories, most common way for musicians to find a gig is through word of mouth. This platform allows musicians to search for opportunities online and saves time.
 
@@ -52,4 +61,4 @@ Milestones to be achieved:
 
 
 * * * * * * * Repo
-(structure of the repo and brief explanation of what each app is for/ what urls or views does) to be added
+(structure of the repo and brief explanation of what each app is for/ what urls or views does) to be adde
