@@ -12,7 +12,7 @@
 4. As a visitor I want to be able read about the website and the developers to further enhance my knowledge of the application.
 
 ### <a name="admins"></a> Admins
-1. As an admin I want to allow users to sign up with their gmail or soundcloud accounts so we don’t have to deal with security issues.
+1. As an admin I want to allow users to link their Soundcloud accounts to show a better understanding of what type of music they are interested in playing.
 
 ### <a name="musicians"></a> Musicians
 1. As a user I want to be able to search for venues who are looking for musicians based on my user profile.
