@@ -3,7 +3,7 @@ Our web app has two designs:
 Anyone visiting the website will see the landing page which includes Upcoming events and who's playing.
 ## 2. For Users
 Our Users (Venues and Musicians) will see more then just the landing page. 
-Web Page Structure
+### Web Page Structure
 * Landing Page
 * Register
 * Login
