@@ -22,12 +22,16 @@ Both users can schedule a meeting online.
 # User Interface 
 Wireframes for each page of the webite:
 1. Landing page
+![](https://raw.githubusercontent.com/bytesizedroll/web_dev_finder/master/wireframe_pics/20161115_185419.jpg)
+
 Wireframe for landing page includes a navigation bar at the top followed by an image. Landing page also includes information about upcoming events and who is playing based on location.
+
 Navigation Bar on the landing page includes
 * Login 
 * Register
 * About 
 1.  A user profile page
+![](https://raw.githubusercontent.com/bytesizedroll/web_dev_finder/master/wireframe_pics/20161115_185422.jpg)
 
 Navigation Bar includes
 * profile
@@ -36,6 +40,8 @@ Navigation Bar includes
 Side bar includes
 TBD
 1.  3-click rule (no more than 3 clicks)
+![](https://raw.githubusercontent.com/bytesizedroll/web_dev_finder/master/wireframe_pics/20161115_185436.jpg)
+
 * For venues: Landing page>profile page> Musicians interested in the events posted by, musicians ads etc
 * For Musicians: Landing page> profile page> Events posted and their ads etc
 
