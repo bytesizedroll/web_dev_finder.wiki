@@ -68,3 +68,8 @@ Milestones to be achieved:
 
 # Implementation
 * Pitch's main functionality is implemented using Django models and foreign key constraints, which allow the models to essentially "talk" to each other.
+* Google's map API is used for the map functionalities.
+* Soundcloud integration is achieved using embedded features provided by Soundcloud.
+* Our calendar display is done using JQuery and JS.
+* A third party text app was used for text notifications.
+
