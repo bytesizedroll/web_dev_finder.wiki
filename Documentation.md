@@ -67,4 +67,4 @@ Milestones to be achieved:
 
 
 # Implementation
-* Pitch is implemented based on our user stories....
+* Pitch's main functionality is implemented using Django models and foreign key constraints, which allow the models to essentially "talk" to each other.
