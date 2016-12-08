@@ -26,4 +26,5 @@ Our Users (Venues and Musicians) will see more then just the landing page.
                 * List of all the posted ads
     * About me
     * Contact
+* About 
 
