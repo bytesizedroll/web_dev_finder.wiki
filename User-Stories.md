@@ -6,10 +6,10 @@
 [Venue Managers](#venue)
 
 ### <a name="Visitors"></a> Visitors
-1. As a visitor on “Pitch” I want to be able to search for venues who are currently playing music of my interest without signing up for an account.
-2. As a visitor on “Pitch” I want to be able to sign up for an account no matter which page I am on and be redirected back to the venue I am currently looking at.
-3. As a visitor I want to be able to look at public user profiles without an account to find new musicians and music.
-4. As a visitor I would like to see map of venues that are hosting different musicians near me so I can listen to some music close to me.
+1. As a visitor on “Pitch” I want to be able to sign up for an account no matter which page I am on and be redirected back to the page I am currently looking at.
+2. As a visitor I want to be able to look at public user profiles without an account to find new musicians and music.
+3. As a visitor I want to see recent uploaded events and musician ads from users and venues.
+4. As a visitor I want to be able read about the website and the developers to further enhance my knowledge of the application.
 
 ### <a name="admins"></a> Admins
 1. As an admin I want to allow users to sign up with their gmail or soundcloud accounts so we don’t have to deal with security issues.
@@ -32,8 +32,9 @@
 13. As a musician I want to be able to negotiate all details of a contract and have someone hold both parties liable.
 14. As a musician I want to get paid the full amount at the end of an event and have a third party hold onto the money from the transaction so that the venue can't try to lowball me.
 15. As a musician I want my fans to know when and where I will be playing next.
-16. As a musician I want to recieve email updates on which venues in my area are hiring musicians.
+16. As a musician I want to receive email updates on which venues in my area are hiring musicians.
 17. As a musician I want to be able to pay to promote my profile and have it show up higher on search queries.
+18. As a musician I would like to see a map of venues that are hosting different musicians near me so I can listen to some music close to me.
 
 ### <a name="venue"></a> Venue Managers
 1. As a venue manager I want to be able to negotiate pay with the talent I am hiring so I can get a fair price.
