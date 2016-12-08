@@ -60,5 +60,5 @@ Milestones to be achieved:
 * Let venues select a musician
 
 
-* * * * * * * Repo
-(structure of the repo and brief explanation of what each app is for/ what urls or views does) to be adde
+# Implementation
+* Pitch is implemented based on our user stories....
