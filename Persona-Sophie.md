@@ -1,4 +1,5 @@
 ### Persona: Sophie Cho (By Connie Liu)
+![sophie](https://lh4.googleusercontent.com/kBJXC9oWGjKN6uwKxkaV-sez9qxGjqoWWRQM8QeuK1aNUFJHbZQLoiJFL2IEQ-j7zP_G_Q5DZCnVDMo=w1366-h644-rw)
 
 Sophie Cho is 23 years old and hopes to be a songwriter and well-known Musician. Sophie lives in Brooklyn, NY and is currently attending Brooklyn College. She is currently working at a local cafe and performs voluntarily on weekends for friends/family. Sophie also sings and plays piano and acoustic guitar at Church on Sundays.
 
